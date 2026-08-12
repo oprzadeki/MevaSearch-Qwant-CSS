@@ -1,0 +1,273 @@
+:root {
+  --app-font: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif !important;
+  --primary: 85 136 238 !important;
+
+  --bg: 255 255 255 !important;
+  --background: 255, 255, 255 !important;
+  --card: 255 255 255 !important;
+  --search: 242 243 245 !important;
+  --border: 229 231 235 !important;
+  --muted: 242 243 245 !important;
+  --muted-fg: 107 114 128 !important;
+  --muted-foreground: 107, 114, 128 !important;
+  --fg: 31 41 55 !important;
+  --foreground: 31, 41, 55 !important;
+  --btn-radius: 24px !important;
+}
+
+.dark {
+  --bg: 28 30 35 !important;
+  --background: 28, 30, 35 !important;
+  --card: 39 42 49 !important;
+  --search: 39 42 49 !important;
+  --border: 63 67 76 !important;
+  --muted: 39 42 49 !important;
+  --muted-fg: 156 163 175 !important;
+  --muted-foreground: 156, 163, 175 !important;
+  --fg: 243 244 246 !important;
+  --foreground: 243, 244, 246 !important;
+  --primary: 111 155 255 !important;
+}
+
+.header{
+background: transparent !important;
+}
+
+header,
+.search-header {
+  box-shadow: none !important;
+  border-bottom: none !important;
+  backdrop-filter: none !important;
+  background: rgb(var(--bg)) !important;
+}
+
+
+.search-input,
+.search-header-input,
+.ssb-input {
+  border: 4px solid transparent !important;
+  border-radius: 24px !important;
+  box-shadow: none !important;
+  transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease !important;
+  background-color: rgb(var(--search)) !important;
+  color: rgb(var(--fg)) !important;
+  box-sizing: border-box !important;
+}
+
+.search-input {
+  padding: 0.9rem 3.5rem 0.9rem 1.5rem !important;
+}
+
+.search-header-input,
+.ssb-input {
+  padding: 0.6rem 3.2rem 0.6rem 1.2rem !important;
+}
+
+.search-lead {
+  display: none;
+}
+
+.search-input:hover,
+.search-header-input:hover,
+.ssb-input:hover,
+.dark .search-input:hover,
+.dark .search-header-input:hover,
+.dark .ssb-input:hover {
+  box-shadow: none !important;
+  border-color: rgb(var(--border)) !important;
+  background-color: rgb(var(--search)) !important;
+}
+
+
+.search-input:focus,
+.search-header-input:focus,
+.ssb-input:focus,
+.dark .search-input:focus,
+.dark .search-header-input:focus,
+.dark .ssb-input:focus {
+  border: 4px solid transparent !important;
+  background-image:
+    linear-gradient(rgb(var(--search)), rgb(var(--search))),
+    linear-gradient(120deg, #5b9bff 0%, #8391ff 45%, #ca8eff 100%) !important;
+  background-origin: border-box !important;
+  background-clip: padding-box, border-box !important;
+
+
+  box-shadow:
+    0 0 22px 5px rgba(180, 140, 255, 0.55),
+    0 0 10px 2px rgba(91, 155, 255, 0.4) !important;
+  outline: none !important;
+}
+
+.search-submit,
+.search-btn {
+  background: transparent !important;
+  color: rgb(var(--primary)) !important;
+  box-shadow: none !important;
+}
+
+.search-submit:hover,
+.search-btn:hover {
+  background: rgba(var(--primary), 0.1) !important;
+}
+
+.nav-btn {
+  font-weight: 500 !important;
+  color: rgb(var(--muted-fg)) !important;
+  border: 1px solid rgb(var(--border)) !important;
+  border-radius: 24px !important;
+  padding: 0.45rem 1.2rem !important;
+  background: transparent !important;
+  font-size: 0.9rem !important;
+  transition: all 0.2s ease !important;
+}
+
+.nav-btn:hover {
+  border-color: rgb(var(--muted-fg)) !important;
+}
+
+.nav-btn.active {
+  background: transparent !important;
+  color: rgb(var(--primary)) !important;
+  border: 1px solid rgb(var(--primary)) !important;
+}
+
+.nav-btn.active::after {
+  display: none !important;
+}
+
+.time-btn {
+  border-radius: 24px !important;
+  font-weight: 400 !important;
+  border: none !important;
+  color: rgb(var(--muted-fg)) !important;
+  background: transparent !important;
+  font-size: 0.85rem !important;
+  padding: 0.3rem 0.5rem !important;
+}
+
+.time-btn:hover {
+  color: rgb(var(--fg)) !important;
+}
+
+.time-btn.active {
+  background: transparent !important;
+  color: rgb(var(--fg)) !important;
+  border-color: transparent !important;
+}
+
+.time-btn.active::before {
+  display: none !important;
+}
+
+#resultsMain.web-results-mcard .result-card,
+#resultsMain.web-results-magazine .result-card {
+  border: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  padding: 0 0 2rem 0 !important;
+}
+
+.result-breadcrumb {
+  align-items: center !important;
+  font-size: 0.85rem !important;
+  color: rgb(var(--muted-fg)) !important;
+  margin-bottom: 6px !important;
+}
+
+.result-favicon {
+  border-radius: 50% !important;
+  border: none !important;
+  padding: 2px !important;
+  width: 20px !important;
+  height: 20px !important;
+  box-sizing: border-box !important;
+  background: rgb(var(--card)) !important;
+  margin-right: 8px !important;
+}
+
+.result-title a {
+  color: rgb(var(--primary)) !important;
+  font-size: 1.15rem !important;
+  font-weight: 500 !important;
+  text-decoration: none !important;
+  line-height: 1.3 !important;
+}
+
+.result-title a:hover {
+  text-decoration: underline !important;
+}
+
+.result-title a:visited,
+.dark .result-title a:visited {
+  color: rgb(var(--primary)) !important;
+  opacity: 0.85 !important;
+}
+
+.result-desc {
+  color: rgb(var(--muted-fg)) !important;
+  opacity: 1 !important;
+  font-size: 0.9rem !important;
+  line-height: 1.5 !important;
+  margin-top: 6px !important;
+}
+
+.related-chip,
+.action-btn {
+  background-color: rgb(var(--search)) !important;
+  border: 1px solid transparent !important;
+  color: rgb(var(--muted-fg)) !important;
+  border-radius: 24px !important;
+  font-size: 0.85rem !important;
+  padding: 0.75rem 1.2rem !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  text-align: left !important;
+  margin-bottom: 0.6rem !important;
+}
+
+.related-chip:hover,
+.action-btn:hover {
+  box-shadow: none !important;
+  border-color: transparent !important;
+  background-color: rgb(var(--border)) !important;
+  color: rgb(var(--fg)) !important;
+}
+
+.dark .action-btn {
+  background-color: rgb(var(--search)) !important;
+  border-color: transparent !important;
+  color: rgb(var(--muted-fg)) !important;
+}
+
+.dark .action-btn:hover {
+  background-color: rgb(var(--border)) !important;
+  color: rgb(var(--fg)) !important;
+}
+
+.ai-response-box-inner {
+  border: 1px solid rgb(var(--border)) !important;
+  border-radius: 16px !important;
+  box-shadow: none !important;
+  background: rgb(var(--search)) !important;
+  padding: 16px !important;
+}
+
+.ai-response-box-inner::after {
+  background: transparent !important;
+}
+
+.ai-response-box-inner::before {
+  display: none;
+}
+
+html.btn-style-square .action-btn,
+html.btn-style-futuristic .action-btn,
+html.search-style-square .search-input,
+html.search-style-futuristic .search-input,
+html.search-style-square .search-header-input,
+html.search-style-futuristic .search-header-input {
+  clip-path: none !important;
+  border-radius: 24px !important;
+}
